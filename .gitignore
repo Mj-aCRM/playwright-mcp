@@ -1,8 +1,59 @@
-node_modules/
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
 test-results/
 playwright-report/
-.vscode/mcp.json
-.idea
-.DS_Store
+
+# Environment
 .env
+.env.local
+.env.*.local
+
+# Build
+build/
+dist/
+
+# Dependencies
+node_modules/
+
+# Package files
+package-lock.json
+
+# Playwright
+playwright-report/
+
+# Claude
+.claude/
+
+# Dev container
+.devcontainer/
+
+# npm
+.npmignore
+
+# Testing
+coverage/
+.nyc_output/
+
+# Sessions
 sessions/
+
+# Misc
+*.tmp
+*.temp
